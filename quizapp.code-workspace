@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "E:/Quizz-App"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "quizapp"
+	}
+}
